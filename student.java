@@ -1,8 +1,14 @@
-public class student {
-    public static void main(String[] args) {
-        String[] name = {"Ashwin","Sonika","Dhanush","Raji","Thilaga"};
-        System.out.println(name[4]);
-        System.out.println(java.util.Arrays.toString(name));
-
-    } 
+class student{
+    String name;
+    static void changename(student s){
+        s.name = "xyz";
+    }
+    public static void main(String[] args){
+        student s1 = new student();
+        s1.name = "ABC";
+        System.out.println("before:" +s1.name);
+        changename(s1);
+        System.out.println("after:" +s1.name);
+    }
 }
+
