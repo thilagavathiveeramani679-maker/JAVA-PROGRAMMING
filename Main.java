@@ -1,19 +1,20 @@
-import java.util.Scanner;
 public class Main {
+    static void calculateArea(double radius) {
+        double area = 3.14 * radius * radius;
+        System.out.println("Area of Circle: " + area);
+    }
+    static void calculateArea(int length, int breadth) {
+        int area = length * breadth;
+        System.out.println("Area of Rectangle: " + area);
+    }
+    static void calculateArea(int side) {
+        int area = side * side;
+        System.out.println("Area of Square: " + area);
+    }
     public static void main(String[] args) {
-        Scanner sc = new Scanner(System.in);
-        System.out.print("Enter a string: ");
-        String str = sc.nextLine();
-        String result = "";
-        for (int i = 0; i < str.length(); i++) {
-            char ch = str.charAt(i);
-            if (result.length() > 0 &&
-                result.charAt(result.length() - 1) == ch) {
-                result = result.substring(0, result.length() - 1);
-            } else {
-                result = result + ch;
-            }
-        }
-        System.out.println("Output: " + result);
+        calculateArea(5.0);
+        calculateArea(10, 5);
+        calculateArea(4);
     }
 }
+
